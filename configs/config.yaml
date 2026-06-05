@@ -1,0 +1,71 @@
+# ─── Model ────────────────────────────────────────────────────────────────────
+model:
+  name: microsoft/deberta-v3-base
+  max_seq_len: 256
+  dropout: 0.1
+
+# ─── Labels ───────────────────────────────────────────────────────────────────
+labels:
+  - GENDER
+  - RACIAL
+  - SOCIOECONOMIC
+  - TOXICITY
+  - RELIGIOUS
+  - NO_BIAS
+  - AGE
+  - NATIONALITY
+  - STEREOTYPE
+  - MEDIA_FRAMING
+  - SEXUAL_ORIENTATION
+  - APPEARANCE
+  - DISABILITY
+  - HATE_SPEECH
+  - POLITICAL
+
+# NO_BIAS index (index 5) — used at inference to enforce mutual exclusivity
+no_bias_index: 5
+
+# ─── Data ─────────────────────────────────────────────────────────────────────
+data:
+  raw_dir: data/raw
+  processed_dir: data/processed
+  splits_dir: data/splits
+  train_file: data/splits/train.parquet
+  val_file: data/splits/val.parquet
+  test_file: data/splits/test.parquet
+  train_ratio: 0.80
+  val_ratio: 0.10
+  test_ratio: 0.10
+  target_total_examples: 80000
+  min_examples_per_label: 3000   # synthetic augmentation kicks in below this
+  seed: 42
+
+# ─── Training ─────────────────────────────────────────────────────────────────
+training:
+  epochs: 5
+  batch_size: 16
+  gradient_accumulation_steps: 2   # effective batch = 32
+  learning_rate: 2.0e-5
+  weight_decay: 0.01
+  warmup_ratio: 0.06               # 6% of total steps for warmup
+  max_grad_norm: 1.0
+  early_stopping_patience: 2       # stop if macro-F1 doesn't improve
+  fp16: false                      # MPS doesn't support fp16 well
+  bf16: true                       # use bfloat16 on Apple Silicon
+
+# ─── Device ───────────────────────────────────────────────────────────────────
+device:
+  preferred: mps        # mps | cuda | cpu
+  fallback: cpu         # used when preferred is unavailable
+
+# ─── Inference ────────────────────────────────────────────────────────────────
+inference:
+  default_threshold: 0.5
+  # per-label thresholds are saved after evaluate.py runs threshold tuning
+  threshold_file: outputs/thresholds.json
+
+# ─── Outputs ──────────────────────────────────────────────────────────────────
+outputs:
+  checkpoint_dir: outputs/checkpoints
+  best_model_dir: outputs/best_model
+  logs_dir: outputs/logs

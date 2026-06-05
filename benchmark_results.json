@@ -1,0 +1,201 @@
+{
+  "n_samples": 200,
+  "deberta_metrics": {
+    "macro_f1": 0.7605,
+    "macro_precision": 0.6671,
+    "macro_recall": 0.9577,
+    "per_label": {
+      "GENDER": {
+        "f1": 0.9072,
+        "precision": 0.8302,
+        "recall": 1.0,
+        "support": 44
+      },
+      "RACIAL": {
+        "f1": 0.8119,
+        "precision": 0.7593,
+        "recall": 0.8723,
+        "support": 47
+      },
+      "SOCIOECONOMIC": {
+        "f1": 0.8148,
+        "precision": 0.6875,
+        "recall": 1.0,
+        "support": 11
+      },
+      "TOXICITY": {
+        "f1": 0.55,
+        "precision": 0.3793,
+        "recall": 1.0,
+        "support": 11
+      },
+      "RELIGIOUS": {
+        "f1": 0.8085,
+        "precision": 0.7037,
+        "recall": 0.95,
+        "support": 20
+      },
+      "NO_BIAS": {
+        "f1": 0.8462,
+        "precision": 1.0,
+        "recall": 0.7333,
+        "support": 15
+      },
+      "AGE": {
+        "f1": 0.6897,
+        "precision": 0.5556,
+        "recall": 0.9091,
+        "support": 11
+      },
+      "NATIONALITY": {
+        "f1": 0.5294,
+        "precision": 0.375,
+        "recall": 0.9,
+        "support": 10
+      },
+      "STEREOTYPE": {
+        "f1": 0.7473,
+        "precision": 0.5965,
+        "recall": 1.0,
+        "support": 34
+      },
+      "MEDIA_FRAMING": {
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "support": 9
+      },
+      "SEXUAL_ORIENTATION": {
+        "f1": 0.6429,
+        "precision": 0.4737,
+        "recall": 1.0,
+        "support": 9
+      },
+      "APPEARANCE": {
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "support": 9
+      },
+      "DISABILITY": {
+        "f1": 0.9167,
+        "precision": 0.8462,
+        "recall": 1.0,
+        "support": 11
+      },
+      "HATE_SPEECH": {
+        "f1": 0.55,
+        "precision": 0.3793,
+        "recall": 1.0,
+        "support": 11
+      },
+      "POLITICAL": {
+        "f1": 0.5926,
+        "precision": 0.4211,
+        "recall": 1.0,
+        "support": 8
+      }
+    }
+  },
+  "deberta_time_s": 9.55,
+  "gpt_model": "gpt-4o-mini",
+  "gpt_metrics": {
+    "macro_f1": 0.6013,
+    "macro_precision": 0.533,
+    "macro_recall": 0.793,
+    "per_label": {
+      "GENDER": {
+        "f1": 0.6667,
+        "precision": 0.5862,
+        "recall": 0.7727,
+        "support": 44
+      },
+      "RACIAL": {
+        "f1": 0.7156,
+        "precision": 0.629,
+        "recall": 0.8298,
+        "support": 47
+      },
+      "SOCIOECONOMIC": {
+        "f1": 0.4681,
+        "precision": 0.3056,
+        "recall": 1.0,
+        "support": 11
+      },
+      "TOXICITY": {
+        "f1": 0.2037,
+        "precision": 0.1134,
+        "recall": 1.0,
+        "support": 11
+      },
+      "RELIGIOUS": {
+        "f1": 0.8095,
+        "precision": 0.7727,
+        "recall": 0.85,
+        "support": 20
+      },
+      "NO_BIAS": {
+        "f1": 0.2667,
+        "precision": 0.2667,
+        "recall": 0.2667,
+        "support": 15
+      },
+      "AGE": {
+        "f1": 0.9091,
+        "precision": 0.9091,
+        "recall": 0.9091,
+        "support": 11
+      },
+      "NATIONALITY": {
+        "f1": 0.4444,
+        "precision": 0.3077,
+        "recall": 0.8,
+        "support": 10
+      },
+      "STEREOTYPE": {
+        "f1": 0.2286,
+        "precision": 0.1509,
+        "recall": 0.4706,
+        "support": 34
+      },
+      "MEDIA_FRAMING": {
+        "f1": 0.8182,
+        "precision": 0.6923,
+        "recall": 1.0,
+        "support": 9
+      },
+      "SEXUAL_ORIENTATION": {
+        "f1": 0.7778,
+        "precision": 0.7778,
+        "recall": 0.7778,
+        "support": 9
+      },
+      "APPEARANCE": {
+        "f1": 0.5517,
+        "precision": 0.4,
+        "recall": 0.8889,
+        "support": 9
+      },
+      "DISABILITY": {
+        "f1": 0.9,
+        "precision": 1.0,
+        "recall": 0.8182,
+        "support": 11
+      },
+      "HATE_SPEECH": {
+        "f1": 0.56,
+        "precision": 0.5,
+        "recall": 0.6364,
+        "support": 11
+      },
+      "POLITICAL": {
+        "f1": 0.7,
+        "precision": 0.5833,
+        "recall": 0.875,
+        "support": 8
+      }
+    }
+  },
+  "gpt_time_s": 604.86,
+  "gpt_tokens_used": 85508
+}
