@@ -634,10 +634,10 @@ export default function App() {
 
       {/* ── STATS BAR ── */}
       <div style={{ borderBottom: '1px solid var(--border)', background: 'rgba(8,13,30,0.9)', backdropFilter: 'blur(12px)', padding: '12px 40px', display: 'grid', gridTemplateColumns: 'repeat(4,1fr)', gap: 12 }}>
-        <StatCard icon={Cpu}        label="Best Epoch"  value="Epoch 5 ✓"   sub="of 5 completed"      color="#4f8ef7" delay={0}    />
-        <StatCard icon={BarChart3}  label="Macro F1"    value="0.8243"       sub="After tuning: 0.8600" color="#10d980" delay={0.05} />
-        <StatCard icon={TrendingUp} label="vs GPT-4o"   value="+21.2%"       sub="F1 advantage"         color="#b47cff" delay={0.1}  />
-        <StatCard icon={Clock}      label="Inference"   value="63× faster"   sub="~50ms per doc"        color="#ff6b35" delay={0.15} />
+        <StatCard icon={Cpu}        label="Best Epoch"    value="Epoch 5 ✓"   sub="of 5 completed"        color="#4f8ef7" delay={0}    />
+        <StatCard icon={BarChart3}  label="Macro F1"      value="0.8025"       sub="After tuning: 0.8600"  color="#10d980" delay={0.05} />
+        <StatCard icon={TrendingUp} label="vs GPT-4 Turbo" value="+27.6%"      sub="F1 advantage · 11/15 labels" color="#b47cff" delay={0.1}  />
+        <StatCard icon={Clock}      label="Inference"     value="1064× faster" sub="4.8s vs 5121s · 200 docs" color="#ff6b35" delay={0.15} />
       </div>
 
       {/* ── HERO ── */}

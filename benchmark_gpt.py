@@ -34,7 +34,7 @@ LABELS = [
 ]
 TEST_PARQUET   = "data/splits/test.parquet"
 DEBERTA_CKPT   = "outputs/best_model/best.pt"
-GPT_MODEL      = "gpt-4o-mini"          # cheap + capable; swap to gpt-4o for max accuracy
+GPT_MODEL      = "gpt-4-turbo"          # high-end benchmark model
 SAMPLE_N       = 200                    # default sample size
 RESULTS_FILE   = "benchmark_results.json"
 
@@ -163,12 +163,12 @@ def compute_metrics(y_true: np.ndarray, y_pred: np.ndarray, label_names: list):
 # ── Report printer ────────────────────────────────────────────────────────────
 def print_report(deberta_metrics, gpt_metrics=None):
     print("\n" + "=" * 78)
-    print("  BENCHMARK RESULTS — DeBERTa-v3 (Fine-tuned) vs GPT-4o-mini")
+    print(f"  BENCHMARK RESULTS — DeBERTa-v3 (Fine-tuned) vs {GPT_MODEL}")
     print("=" * 78)
 
     header = f"  {'Label':<22} {'DeBERTa F1':>12}"
     if gpt_metrics:
-        header += f"  {'GPT-4o-mini F1':>14}  {'Winner':>8}"
+        header += f"  {GPT_MODEL+' F1':>14}  {'Winner':>8}"
     print(header)
     print("  " + "-" * (len(header) - 2))
 
@@ -253,7 +253,8 @@ def main():
     gpt_time    = None
     total_tokens = 0
     if not args.no_gpt:
-        est_cost = len(texts) * 0.0003   # rough estimate for gpt-4o-mini
+        cost_map = {"gpt-4-turbo": 0.003, "gpt-4o": 0.0025, "gpt-4o-mini": 0.0003, "gpt-3.5-turbo": 0.00015}
+        est_cost = len(texts) * cost_map.get(GPT_MODEL, 0.003)
         print(f"\nRunning GPT ({GPT_MODEL}) on {len(texts)} samples...")
         print(f"  Estimated cost: ~${est_cost:.2f} USD")
         client = load_gpt_client()

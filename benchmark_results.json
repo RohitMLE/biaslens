@@ -1,61 +1,61 @@
 {
   "n_samples": 200,
   "deberta_metrics": {
-    "macro_f1": 0.7605,
-    "macro_precision": 0.6671,
-    "macro_recall": 0.9577,
+    "macro_f1": 0.8025,
+    "macro_precision": 0.7234,
+    "macro_recall": 0.9382,
     "per_label": {
       "GENDER": {
-        "f1": 0.9072,
-        "precision": 0.8302,
+        "f1": 0.9362,
+        "precision": 0.88,
         "recall": 1.0,
         "support": 44
       },
       "RACIAL": {
-        "f1": 0.8119,
-        "precision": 0.7593,
-        "recall": 0.8723,
+        "f1": 0.84,
+        "precision": 0.7925,
+        "recall": 0.8936,
         "support": 47
       },
       "SOCIOECONOMIC": {
-        "f1": 0.8148,
-        "precision": 0.6875,
+        "f1": 1.0,
+        "precision": 1.0,
         "recall": 1.0,
         "support": 11
       },
       "TOXICITY": {
-        "f1": 0.55,
-        "precision": 0.3793,
-        "recall": 1.0,
+        "f1": 0.5625,
+        "precision": 0.4286,
+        "recall": 0.8182,
         "support": 11
       },
       "RELIGIOUS": {
-        "f1": 0.8085,
-        "precision": 0.7037,
-        "recall": 0.95,
+        "f1": 0.766,
+        "precision": 0.6667,
+        "recall": 0.9,
         "support": 20
       },
       "NO_BIAS": {
-        "f1": 0.8462,
+        "f1": 0.9655,
         "precision": 1.0,
-        "recall": 0.7333,
+        "recall": 0.9333,
         "support": 15
       },
       "AGE": {
-        "f1": 0.6897,
-        "precision": 0.5556,
+        "f1": 0.8,
+        "precision": 0.7143,
         "recall": 0.9091,
         "support": 11
       },
       "NATIONALITY": {
-        "f1": 0.5294,
-        "precision": 0.375,
-        "recall": 0.9,
+        "f1": 0.5714,
+        "precision": 0.4444,
+        "recall": 0.8,
         "support": 10
       },
       "STEREOTYPE": {
-        "f1": 0.7473,
-        "precision": 0.5965,
+        "f1": 0.8608,
+        "precision": 0.7556,
         "recall": 1.0,
         "support": 34
       },
@@ -78,102 +78,102 @@
         "support": 9
       },
       "DISABILITY": {
-        "f1": 0.9167,
-        "precision": 0.8462,
+        "f1": 0.88,
+        "precision": 0.7857,
         "recall": 1.0,
         "support": 11
       },
       "HATE_SPEECH": {
-        "f1": 0.55,
-        "precision": 0.3793,
-        "recall": 1.0,
+        "f1": 0.5455,
+        "precision": 0.4091,
+        "recall": 0.8182,
         "support": 11
       },
       "POLITICAL": {
-        "f1": 0.5926,
-        "precision": 0.4211,
+        "f1": 0.6667,
+        "precision": 0.5,
         "recall": 1.0,
         "support": 8
       }
     }
   },
-  "deberta_time_s": 9.55,
-  "gpt_model": "gpt-4o-mini",
+  "deberta_time_s": 4.81,
+  "gpt_model": "gpt-4-turbo",
   "gpt_metrics": {
-    "macro_f1": 0.6013,
-    "macro_precision": 0.533,
-    "macro_recall": 0.793,
+    "macro_f1": 0.6289,
+    "macro_precision": 0.5525,
+    "macro_recall": 0.8282,
     "per_label": {
       "GENDER": {
-        "f1": 0.6667,
-        "precision": 0.5862,
-        "recall": 0.7727,
+        "f1": 0.7579,
+        "precision": 0.7059,
+        "recall": 0.8182,
         "support": 44
       },
       "RACIAL": {
-        "f1": 0.7156,
-        "precision": 0.629,
-        "recall": 0.8298,
+        "f1": 0.7292,
+        "precision": 0.7143,
+        "recall": 0.7447,
         "support": 47
       },
       "SOCIOECONOMIC": {
-        "f1": 0.4681,
-        "precision": 0.3056,
+        "f1": 0.7333,
+        "precision": 0.5789,
         "recall": 1.0,
         "support": 11
       },
       "TOXICITY": {
-        "f1": 0.2037,
-        "precision": 0.1134,
+        "f1": 0.2444,
+        "precision": 0.1392,
         "recall": 1.0,
         "support": 11
       },
       "RELIGIOUS": {
-        "f1": 0.8095,
-        "precision": 0.7727,
-        "recall": 0.85,
+        "f1": 0.7826,
+        "precision": 0.6923,
+        "recall": 0.9,
         "support": 20
       },
       "NO_BIAS": {
-        "f1": 0.2667,
-        "precision": 0.2667,
-        "recall": 0.2667,
+        "f1": 0.3784,
+        "precision": 0.3182,
+        "recall": 0.4667,
         "support": 15
       },
       "AGE": {
-        "f1": 0.9091,
-        "precision": 0.9091,
-        "recall": 0.9091,
+        "f1": 0.9565,
+        "precision": 0.9167,
+        "recall": 1.0,
         "support": 11
       },
       "NATIONALITY": {
-        "f1": 0.4444,
-        "precision": 0.3077,
-        "recall": 0.8,
+        "f1": 0.3429,
+        "precision": 0.24,
+        "recall": 0.6,
         "support": 10
       },
       "STEREOTYPE": {
-        "f1": 0.2286,
-        "precision": 0.1509,
-        "recall": 0.4706,
+        "f1": 0.2411,
+        "precision": 0.1589,
+        "recall": 0.5,
         "support": 34
       },
       "MEDIA_FRAMING": {
-        "f1": 0.8182,
-        "precision": 0.6923,
+        "f1": 0.9474,
+        "precision": 0.9,
         "recall": 1.0,
         "support": 9
       },
       "SEXUAL_ORIENTATION": {
-        "f1": 0.7778,
-        "precision": 0.7778,
-        "recall": 0.7778,
+        "f1": 0.6667,
+        "precision": 0.6667,
+        "recall": 0.6667,
         "support": 9
       },
       "APPEARANCE": {
-        "f1": 0.5517,
-        "precision": 0.4,
-        "recall": 0.8889,
+        "f1": 0.6,
+        "precision": 0.4286,
+        "recall": 1.0,
         "support": 9
       },
       "DISABILITY": {
@@ -183,19 +183,19 @@
         "support": 11
       },
       "HATE_SPEECH": {
-        "f1": 0.56,
-        "precision": 0.5,
-        "recall": 0.6364,
+        "f1": 0.5128,
+        "precision": 0.3571,
+        "recall": 0.9091,
         "support": 11
       },
       "POLITICAL": {
-        "f1": 0.7,
-        "precision": 0.5833,
-        "recall": 0.875,
+        "f1": 0.64,
+        "precision": 0.4706,
+        "recall": 1.0,
         "support": 8
       }
     }
   },
-  "gpt_time_s": 604.86,
-  "gpt_tokens_used": 85508
+  "gpt_time_s": 5121.01,
+  "gpt_tokens_used": 84860
 }
